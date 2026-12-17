@@ -1,0 +1,4 @@
+# Reviewed false positive: a synthetic JWT-shaped token in the redaction test,
+# assembled to exercise redact() (the live file builds it at runtime; this entry
+# covers the historical commit that still carries the literal).
+08a67822ca0f5db4f7d5d1599421f60efc1783fc:download/OpenEye/tests/test_stress_and_edges.py:jwt:198

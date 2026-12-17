@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=OpenEye
+Comment=Open-source computer-use agent: full screen by default, Private mode for one app
+Exec=openeye
+Icon=openeye
+Terminal=true
+Categories=Utility;

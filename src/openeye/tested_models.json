@@ -1,0 +1,8 @@
+{
+  "about": "Models that passed the OpenEye benchmark (item 395). openeye models marks them 'tested with OpenEye'. Add an id only after it passes the benchmark.",
+  "updated": "2026-12-15",
+  "models": {
+    "openrouter": [],
+    "vercel": []
+  }
+}
